@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Sanctuary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="top-nav">
+        <div class="nav-logo">
+            <div class="nav-logo-icon">🏥</div>
+            Clinical Sanctuary
+        </div>
+        <div class="nav-right">
+            <button class="nav-icon-btn" title="Alerts">🔔</button>
+            <div class="nav-avatar">A</div>
+        </div>
+    </nav>
+
+    <div class="tab-bar">
+        <button class="tab-btn active" data-tab="dashboard">🏠 Home</button>
+        <button class="tab-btn" data-tab="queue">🎟 Queue</button>
+        <button class="tab-btn" data-tab="departments">🏢 Departments</button>
+        <button class="tab-btn" data-tab="history">📋 History</button>
+        <button class="tab-btn" data-tab="map">🗺 Map</button>
+        <button class="tab-btn" data-tab="alerts">🔔 Alerts</button>
+    </div>
+
+    <div class="main">
+
+        <!-- DASHBOARD -->
+        <div class="screen active" id="screen-dashboard">
+            <div class="hero-card">
+                <div class="hero-top">
+                    <div>
+                        <div class="patient-services-label">Patient
+                            Services</div>
+                        <div class="hero-name">Good Morning, Patient 👋</div>
+                        <div class="hero-sub">AIIMS, Delhi · Visit status updated</div>
+                    </div>
+                    <span class="badge badge-green">● Live</span>
+                </div>
+                <div class="hero-token-box">
+                    <div>
+                        <div class="your-token-label">
+                            Your Token</div>
+                        <div class="token-num">H-32</div>
+                    </div>
+                    <div class="token-sep"></div>
+                    <div class="token-meta">
+                        <div class="token-dept">Cardiology Dept.</div>
+                        <div class="token-loc">Wing C · Floor 2 · Dr. Jenkins</div>
+                        <div class="token-meta-spacing"><span class="badge badge-blue">6th in line</span></div>
+                    </div>
+                    <div style="font-size:20px;opacity:0.4">›</div>
+                </div>
+                <div class="hero-actions">
+                    <button class="hero-btn solid">🔔
+                        Notify at 2nd</button>
+                    <button class="hero-btn">🧭 Navigate</button>
+                    <button class="hero-btn">🎫 Ticket</button>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-box">
+                    <div class="stat-val" style="color:var(--blue)">~15m</div>
+                    <div class="stat-lbl">Est. Wait</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-val">9</div>
+                    <div class="stat-lbl">Ahead of You</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-val">H-26</div>
+                    <div class="stat-lbl">Serving Now</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-val">18m</div>
+                    <div class="stat-lbl">Avg/Patient</div>
+                </div>
+            </div>
+
+            <div class="qp-card">
+                <div class="qp-header">
+                    <span class="qp-title">Queue Progress</span>
+                    <span class="qp-pct">75% to your turn</span>
+                </div>
+                <div class="progress-bg">
+                    <div class="progress-fill" style="width:75%"></div>
+                </div>
+                <div class="qp-labels"><span>H-00 Start</span><span>H-26 Now</span><span>H-32 You</span></div>
+            </div>
+
+            <div class="quick-grid">
+                <div class="quick-btn">
+                    <div class="quick-btn-icon">🎟</div>
+                    <div class="quick-btn-label">Take Token</div>
+                </div>
+                <div class="quick-btn">
+                    <div class="quick-btn-icon">🗺</div>
+                    <div class="quick-btn-label">Facility Map</div>
+                </div>
+                <div class="quick-btn">
+                    <div class="quick-btn-icon">📋</div>
+                    <div class="quick-btn-label">History</div>
+                </div>
+                <div class="quick-btn">
+                    <div class="quick-btn-icon">💬</div>
+                    <div class="quick-btn-label">Support</div>
+                </div>
+            </div>
+
+            <div class="flex-between mb-10">
+                <div class="fw6">Today's Schedule</div>
+                <span class="link">View Full →</span>
+            </div>
+
+            <div class="sched-item">
+                <div class="sched-time">
+                    <div class="sched-time-val">13:30</div>
+                    <div class="sched-time-lbl">Wing C</div>
+                </div>
+                <div class="sched-line"></div>
+                <div style="flex:1">
+                    <div style="font-weight:600">Blood Analysis</div>
+                    <div style="font-size:12px;color:var(--muted)">Wing C, Al1 · Dr. Sarah Jenkins</div>
+                </div>
+                <span class="badge badge-blue">Upcoming</span>
+                <span class="row-arrow">›</span>
+            </div>
+            <div class="sched-item">
+                <div class="sched-time">
+                    <div class="sched-time-val">02:15</div>
+                    <div class="sched-time-lbl">Wing B</div>
+                </div>
+                <div class="sched-line"></div>
+                <div style="flex:1">
+                    <div style="font-weight:600">Physical Rehab</div>
+                    <div style="font-size:12px;color:var(--muted)">B1-N1-B · Dr. Aris V.</div>
+                </div>
+                <span class="badge badge-amber">Later</span>
+                <span class="row-arrow">›</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="flex-between mb-10">
+                <div class="fw6">Sanctuary Alerts</div>
+                <span class="link">View All →</span>
+            </div>
+
+            <div class="alert-banner" style="background:#f0fdf4;color:#15803d">
+                <div style="font-size:20px">✅</div>
+                <div style="flex:1">
+                    <div style="font-weight:600;font-size:14px">Results are Ready</div>
+                    <div style="font-size:12px;opacity:0.8;margin-top:1px">Your MRI Results from Tuesday are ready in
+                        your portal.</div>
+                </div>
+                <div style="font-size:11px;opacity:0.6;flex-shrink:0">Now</div>
+            </div>
+            <div class="alert-banner" style="background:var(--blue-light);color:#1d4ed8">
+                <div style="font-size:20px">🛡️</div>
+                <div style="flex:1">
+                    <div style="font-weight:600;font-size:14px">Safety Protocol</div>
+                    <div style="font-size:12px;opacity:0.8;margin-top:1px">Masks required in Wing A respiratory units.
+                    </div>
+                </div>
+                <div style="font-size:11px;opacity:0.6;flex-shrink:0">1h</div>
+            </div>
+
+            <div class="live-nav-section">
+                <div class="live-nav-icon">🧭</div>
+                <div class="live-nav-text">
+                    <div class="live-nav-title">Live Navigation</div>
+                    <div class="live-nav-sub">Explore Wing C · Floor 2</div>
+                </div>
+                <button class="btn btn-sm live-nav-btn">Start →</button>
+            </div>
+        </div>
+
+        <!-- QUEUE -->
+        <div class="screen" id="screen-queue">
+            <div class="queue-hero">
+                <div class="queue-badge">● Active Appointment</div>
+                <div class="queue-dept-title">Cardiology Department</div>
+                <div class="queue-token-big">H-32</div>
+                <div class="queue-pos">6th in line · ~15 mins estimated wait</div>
+                <div class="queue-meta-row">
+                    <div class="qm">
+                        <div class="qm-val">H-26</div>
+                        <div class="qm-label">Serving Now</div>
+                    </div>
+                    <div class="qm">
+                        <div class="qm-val">9</div>
+                        <div class="qm-label">Ahead of You</div>
+                    </div>
+                    <div class="qm">
+                        <div class="qm-val">18m</div>
+                        <div class="qm-label">Avg/Patient</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="queue-btn-row mb-10">
+                <button class="btn btn-primary">🔔 Notify
+                    when 2nd</button>
+                <button class="btn btn-secondary">🎫 View Ticket</button>
+            </div>
+            <button class="btn btn-secondary btn-full mb-14">🧭 Facility Navigation</button>
+
+            <div class="card mb-14">
+                <div class="row">
+                    <div class="row-icon icon-bg-blue">📊</div>
+                    <div class="row-body">
+                        <div class="row-title">View Live Queue Status</div>
+                        <div class="row-sub">Real-time queue for all departments</div>
+                    </div>
+                    <div class="row-right"><span class="badge badge-blue">Live</span><span class="row-arrow">›</span>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-green">💾</div>
+                    <div class="row-body">
+                        <div class="row-title">Save to Wallet</div>
+                        <div class="row-sub">Store your token for offline access</div>
+                    </div>
+                    <div class="row-right"><span class="row-arrow">›</span></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-amber">⏰</div>
+                    <div class="row-body">
+                        <div class="row-title">Set Reminder</div>
+                        <div class="row-sub">Alert 5 minutes before your turn</div>
+                    </div>
+                    <div class="row-right"><span class="row-arrow">›</span></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-red">❌</div>
+                    <div class="row-body">
+                        <div class="row-title text-red">Cancel Token</div>
+                        <div class="row-sub">Remove yourself from this queue</div>
+                    </div>
+                    <div class="row-right"><span class="row-arrow text-red">›</span></div>
+                </div>
+            </div>
+
+            <div class="flex-between mb-10">
+                <div class="fw6">Nearby Facilities</div>
+                <span class="link">View on Map →</span>
+            </div>
+            <div class="card">
+                <div class="row">
+                    <div class="row-icon icon-bg-blue">💊</div>
+                    <div class="row-body">
+                        <div class="row-title">Main Pharmacy</div>
+                        <div class="row-sub">120m away · Level 1</div>
+                    </div>
+                    <div class="row-right"><button class="btn btn-sm btn-primary">Navigate</button></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-amber">🍽️</div>
+                    <div class="row-body">
+                        <div class="row-title">Cafeteria</div>
+                        <div class="row-sub">450m away · Ground Floor</div>
+                    </div>
+                    <div class="row-right"><button class="btn btn-sm btn-secondary">Navigate</button></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-green">🚻</div>
+                    <div class="row-body">
+                        <div class="row-title">Restrooms</div>
+                        <div class="row-sub">50m away · This Level</div>
+                    </div>
+                    <div class="row-right"><button class="btn btn-sm btn-secondary">Navigate</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DEPARTMENTS -->
+        <div class="screen" id="screen-departments">
+            <div class="search-box">
+                <span style="font-size:16px;color:var(--light)">🔍</span>
+                <input type="text" placeholder="Search departments or doctors..." />
+                <button class="btn btn-sm btn-secondary">Filter</button>
+            </div>
+            <div class="filter-chips">
+                <button class="chip active">All Levels</button>
+                <button class="chip">Level 1</button>
+                <button class="chip">Level 2</button>
+                <button class="chip">Level 3</button>
+                <button class="chip">Wing A</button>
+                <button class="chip">Wing B</button>
+                <button class="chip">Wing C</button>
+            </div>
+            <div class="dept-grid-2" id="dept-list">
+                <div class="dept-card">
+                    <div class="dept-row">
+                        <div class="dept-icon icon-bg-blue">🩺</div>
+                        <div class="dept-info">
+                            <div class="dept-name">General OPD</div>
+                            <div class="dept-loc">Floor 1 · Wing A</div>
+                        </div>
+                        <div class="dept-right">
+                            <div class="dept-wait">~15m</div>
+                            <div class="dept-wait-lbl">wait</div>
+                        </div>
+                        <span class="row-arrow">›</span>
+                    </div>
+                    <div class="dept-footer">
+                        <button class="btn btn-primary btn-sm" style="flex:1">🎟 Take Token</button>
+                        <button class="btn btn-secondary btn-sm">🗺 Map</button>
+                    </div>
+                </div>
+                <div class="dept-card">
+                    <div class="dept-row">
+                        <div class="dept-icon icon-bg-green">👶</div>
+                        <div class="dept-info">
+                            <div class="dept-name">Pediatrics</div>
+                            <div class="dept-loc">Floor 2 · Wing B</div>
+                        </div>
+                        <div class="dept-right">
+                            <div class="dept-wait">~45m</div>
+                            <div class="dept-wait-lbl">wait</div>
+                        </div>
+                        <span class="row-arrow">›</span>
+                    </div>
+                    <div class="dept-footer">
+                        <button class="btn btn-primary btn-sm" style="flex:1">🎟 Take Token</button>
+                        <button class="btn btn-secondary btn-sm">🗺 Map</button>
+                    </div>
+                </div>
+                <div class="dept-card">
+                    <div class="dept-row">
+                        <div class="dept-icon icon-bg-red">🦴</div>
+                        <div class="dept-info">
+                            <div class="dept-name">Orthopedics</div>
+                            <div class="dept-loc">Floor 3 · Wing C</div>
+                        </div>
+                        <div class="dept-right">
+                            <div class="dept-wait">~10m</div>
+                            <div class="dept-wait-lbl">wait</div>
+                        </div>
+                        <span class="row-arrow">›</span>
+                    </div>
+                    <div class="dept-footer">
+                        <button class="btn btn-primary btn-sm" style="flex:1">🎟 Take Token</button>
+                        <button class="btn btn-secondary btn-sm">🗺 Map</button>
+                    </div>
+                </div>
+                <div class="dept-card">
+                    <div class="dept-row">
+                        <div class="dept-icon icon-bg-amber">👂</div>
+                        <div class="dept-info">
+                            <div class="dept-name">ENT</div>
+                            <div class="dept-loc">Floor 2 · Wing A</div>
+                        </div>
+                        <div class="dept-right">
+                            <div class="dept-wait">~20m</div>
+                            <div class="dept-wait-lbl">wait</div>
+                        </div>
+                        <span class="row-arrow">›</span>
+                    </div>
+                    <div class="dept-footer">
+                        <button class="btn btn-primary btn-sm" style="flex:1">🎟 Take Token</button>
+                        <button class="btn btn-secondary btn-sm">🗺 Map</button>
+                    </div>
+                </div>
+                <div class="dept-card">
+                    <div class="dept-row">
+                        <div class="dept-icon icon-bg-green">🦷</div>
+                        <div class="dept-info">
+                            <div class="dept-name">Dental</div>
+                            <div class="dept-loc">Floor 1 · Ground</div>
+                        </div>
+                        <div class="dept-right">
+                            <div class="dept-wait">~60m</div>
+                            <div class="dept-wait-lbl">wait</div>
+                        </div>
+                        <span class="row-arrow">›</span>
+                    </div>
+                    <div class="dept-footer">
+                        <button class="btn btn-secondary btn-sm" style="flex:1">📋 Join Waitlist</button>
+                        <button class="btn btn-secondary btn-sm">🗺 Map</button>
+                    </div>
+                </div>
+                <div class="dept-card">
+                    <div class="dept-row">
+                        <div class="dept-icon icon-bg-purple">🫁</div>
+                        <div class="dept-info">
+                            <div class="dept-name">Pulmonology</div>
+                            <div class="dept-loc">Floor 3 · Wing B</div>
+                        </div>
+                        <div class="dept-right">
+                            <div class="dept-wait">~35m</div>
+                            <div class="dept-wait-lbl">wait</div>
+                        </div>
+                        <span class="row-arrow">›</span>
+                    </div>
+                    <div class="dept-footer">
+                        <button class="btn btn-primary btn-sm" style="flex:1">🎟 Take Token</button>
+                        <button class="btn btn-secondary btn-sm">🗺 Map</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HISTORY -->
+        <div class="screen" id="screen-history">
+            <div class="flex-between mb-14">
+                <div>
+                    <div class="fw6 hist-section-title">Patient Records</div>
+                    <div class="hist-section-sub">Queue logs &amp; visit history</div>
+                </div>
+                <button class="btn btn-secondary btn-sm">Filter ▾</button>
+            </div>
+
+            <div class="hist-card">
+                <div class="hist-token" style="color:var(--green)">C-42</div>
+                <div class="hist-info">
+                    <div class="hist-dept">Cardiology Department</div>
+                    <div class="hist-date">Oct 24, 2023 · 10:16 AM</div>
+                </div>
+                <span class="badge badge-green">Completed</span>
+                <span class="row-arrow">›</span>
+            </div>
+            <div class="hist-card">
+                <div class="hist-token" style="color:var(--red)">D-12</div>
+                <div class="hist-info">
+                    <div class="hist-dept">Dermatology Clinic</div>
+                    <div class="hist-date">Oct 15, 2023 · 02:06 PM</div>
+                </div>
+                <span class="badge badge-red">Cancelled</span>
+                <span class="row-arrow">›</span>
+            </div>
+            <div class="hist-card">
+                <div class="hist-token" style="color:var(--blue)">P-09</div>
+                <div class="hist-info">
+                    <div class="hist-dept">Pediatrics Unit</div>
+                    <div class="hist-date">Oct 10, 2023 · Dr. Aris V.</div>
+                </div>
+                <span class="badge badge-amber">Pending</span>
+                <span class="row-arrow">›</span>
+            </div>
+            <div class="hist-card">
+                <div class="hist-token" style="color:var(--green)">H-18</div>
+                <div class="hist-info">
+                    <div class="hist-dept">Orthopedics</div>
+                    <div class="hist-date">Sep 30, 2023 · 09:00 AM</div>
+                </div>
+                <span class="badge badge-green">Completed</span>
+                <span class="row-arrow">›</span>
+            </div>
+            <div class="hist-card">
+                <div class="hist-token" style="color:var(--green)">E-05</div>
+                <div class="hist-info">
+                    <div class="hist-dept">ENT Department</div>
+                    <div class="hist-date">Sep 20, 2023 · 11:30 AM</div>
+                </div>
+                <span class="badge badge-green">Completed</span>
+                <span class="row-arrow">›</span>
+            </div>
+
+            <div style="display:flex;gap:10px;margin-top:14px">
+                <button class="btn btn-secondary" style="flex:1">⬇
+                    Download</button>
+                <button class="btn btn-secondary" style="flex:1">↗
+                    Share</button>
+            </div>
+        </div>
+
+        <!-- MAP -->
+        <div class="screen" id="screen-map">
+            <div class="search-box mb-14">
+                <span style="font-size:16px;color:var(--light)">🔍</span>
+                <input type="text" placeholder="Search departments, facilities..." />
+            </div>
+            <div class="filter-chips mb-14">
+                <button class="chip active">All Levels</button>
+                <button class="chip">Level 1</button>
+                <button class="chip">Level 2</button>
+                <button class="chip">Level 3</button>
+            </div>
+            <div class="map-svg-wrap">
+                <svg width="100%" viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="500" height="280" fill="#d9e8f5" />
+                    <rect x="0" y="120" width="500" height="38" fill="#c1d6e8" rx="2" />
+                    <rect x="215" y="0" width="58" height="280" fill="#c1d6e8" rx="2" />
+                    <rect x="24" y="24" width="170" height="86" rx="8" fill="#b5cde3" stroke="white" stroke-width="2" />
+                    <text x="109" y="62" text-anchor="middle" font-family="Inter" font-size="12" fill="#1e3a5f"
+                        font-weight="700">General OPD</text>
+                    <text x="109" y="78" text-anchor="middle" font-family="Inter" font-size="10" fill="#64748b">Wing A ·
+                        Level 1</text>
+                    <text x="109" y="95" text-anchor="middle" font-family="Inter" font-size="10" fill="#2563eb"
+                        font-weight="600">~15m wait</text>
+                    <rect x="300" y="24" width="170" height="86" rx="8" fill="#b8ddd5" stroke="white"
+                        stroke-width="2" />
+                    <text x="385" y="62" text-anchor="middle" font-family="Inter" font-size="12" fill="#065f46"
+                        font-weight="700">Pediatrics</text>
+                    <text x="385" y="78" text-anchor="middle" font-family="Inter" font-size="10" fill="#64748b">Wing B ·
+                        Level 2</text>
+                    <text x="385" y="95" text-anchor="middle" font-family="Inter" font-size="10" fill="#d97706"
+                        font-weight="600">~45m wait</text>
+                    <rect x="24" y="168" width="170" height="86" rx="8" fill="#ddd4f5" stroke="white"
+                        stroke-width="2" />
+                    <text x="109" y="206" text-anchor="middle" font-family="Inter" font-size="12" fill="#4c1d95"
+                        font-weight="700">Orthopedics</text>
+                    <text x="109" y="222" text-anchor="middle" font-family="Inter" font-size="10" fill="#64748b">Wing C
+                        · Level 3</text>
+                    <text x="109" y="239" text-anchor="middle" font-family="Inter" font-size="10" fill="#16a34a"
+                        font-weight="600">~10m wait</text>
+                    <rect x="300" y="168" width="170" height="86" rx="8" fill="#fddcb5" stroke="white"
+                        stroke-width="2" />
+                    <text x="385" y="206" text-anchor="middle" font-family="Inter" font-size="12" fill="#92400e"
+                        font-weight="700">Dental</text>
+                    <text x="385" y="222" text-anchor="middle" font-family="Inter" font-size="10" fill="#64748b">Wing D
+                        · Level 1</text>
+                    <text x="385" y="239" text-anchor="middle" font-family="Inter" font-size="10" fill="#dc2626"
+                        font-weight="600">~60m wait</text>
+                    <polyline points="244,211 244,139 300,139 385,139 385,168" stroke="#2563eb" stroke-width="2.5"
+                        fill="none" stroke-dasharray="6,4" />
+                    <circle cx="244" cy="215" r="9" fill="#dc2626" stroke="white" stroke-width="2" />
+                    <text x="244" y="219" text-anchor="middle" font-family="Inter" font-size="7" fill="white"
+                        font-weight="700">YOU</text>
+                    <circle cx="385" cy="164" r="9" fill="#16a34a" stroke="white" stroke-width="2" />
+                    <text x="385" y="168" text-anchor="middle" font-family="Inter" font-size="7" fill="white"
+                        font-weight="700">GO</text>
+                </svg>
+                <div class="map-controls">
+                    <button class="map-ctrl-btn">+</button>
+                    <button class="map-ctrl-btn">−</button>
+                    <button class="map-ctrl-btn">📍</button>
+                </div>
+            </div>
+
+            <div class="flex-between mb-10">
+                <div class="fw6">Nearby Facilities</div>
+                <span class="link">View All →</span>
+            </div>
+            <div class="card">
+                <div class="row">
+                    <div class="row-icon icon-bg-blue">💊</div>
+                    <div class="row-body">
+                        <div class="row-title">Main Pharmacy</div>
+                        <div class="row-sub">120m away · Level 1</div>
+                    </div>
+                    <div class="row-right"><button class="btn btn-sm btn-primary">Navigate</button>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-amber">🍽️</div>
+                    <div class="row-body">
+                        <div class="row-title">Cafeteria</div>
+                        <div class="row-sub">450m away · Ground Floor</div>
+                    </div>
+                    <div class="row-right"><button class="btn btn-sm btn-secondary">Navigate</button>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-green">🚻</div>
+                    <div class="row-body">
+                        <div class="row-title">Restrooms</div>
+                        <div class="row-sub">50m away · This Level</div>
+                    </div>
+                    <div class="row-right"><button class="btn btn-sm btn-secondary">Navigate</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ALERTS -->
+        <div class="screen" id="screen-alerts">
+            <div class="flex-between mb-14">
+                <div>
+                    <div class="fw6 notification-title">Notification Center</div>
+                    <div class="notification-sub">Manage your visit alerts</div>
+                </div>
+                <button class="btn btn-secondary btn-sm">Mark all
+                    read</button>
+            </div>
+
+            <div class="section-label">Vital Notifications</div>
+            <div class="card mb-14">
+                <div class="row">
+                    <div class="row-icon icon-bg-blue">📞</div>
+                    <div class="row-body">
+                        <div class="row-title">Token Calls</div>
+                        <div class="row-sub">Alert when your token is called</div>
+                    </div>
+                    <div class="toggle-wrap on"></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-amber">⏰</div>
+                    <div class="row-body">
+                        <div class="row-title">Wait Time Updates</div>
+                        <div class="row-sub">Major changes in estimated time</div>
+                    </div>
+                    <div class="toggle-wrap on"></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-green">📢</div>
+                    <div class="row-body">
+                        <div class="row-title">General Announcements</div>
+                        <div class="row-sub">Hospital-wide notices</div>
+                    </div>
+                    <div class="toggle-wrap"></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-purple">🎵</div>
+                    <div class="row-body">
+                        <div class="row-title">Alert Sound</div>
+                        <div class="row-sub">Clinical Soft Chime</div>
+                    </div>
+                    <div class="row-right"><span style="color:var(--muted);font-size:13px">Change</span><span
+                            class="row-arrow">›</span></div>
+                </div>
+                <div class="row">
+                    <div class="row-icon icon-bg-red">🌙</div>
+                    <div class="row-body">
+                        <div class="row-title">Quiet Hours</div>
+                        <div class="row-sub">22:00 → 07:00</div>
+                    </div>
+                    <div class="row-right"><span style="color:var(--muted);font-size:13px">Edit</span><span
+                            class="row-arrow">›</span></div>
+                </div>
+            </div>
+
+            <div class="section-label">Recent Notifications</div>
+            <div class="card mb-14">
+                <div class="row">
+                    <div class="notification-indicator notification-indicator-blue"></div>
+                    <div class="row-body">
+                        <div class="row-title notification-msg-title">Token H-32 approaching!</div>
+                        <div class="row-sub">6th in Cardiology — head to Wing C, Floor 2</div>
+                        <div class="notification-time">3 minutes ago</div>
+                    </div>
+                    <span class="row-arrow">›</span>
+                </div>
+                <div class="row">
+                    <div class="notification-indicator notification-indicator-blue"></div>
+                    <div class="row-body">
+                        <div class="row-title notification-msg-title">MRI Results Available</div>
+                        <div class="row-sub">Radiology results from Tuesday are ready in your portal</div>
+                        <div class="notification-time">1 hour ago</div>
+                    </div>
+                    <span class="row-arrow">›</span>
+                </div>
+                <div class="row">
+                    <div class="notification-indicator notification-indicator-border"></div>
+                    <div class="row-body">
+                        <div class="row-title notification-title-muted">Schedule Updated</div>
+                        <div class="row-sub">Physical Rehab confirmed for today at 02:15 PM</div>
+                        <div class="notification-time">Yesterday</div>
+                    </div>
+                    <span class="row-arrow">›</span>
+                </div>
+            </div>
+            <div class="concierge-container">
+                <div class="concierge-icon">💬</div>
+                <div class="queue-flex-row">
+                    <div class="concierge-title">Need assistance?</div>
+                    <div class="concierge-text">Talk to a concierge about your alerts.</div>
+                </div>
+                <button class="btn btn-primary btn-sm">Contact
+                    Help</button>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bottom-nav">
+        <div class="bottom-nav-inner">
+            <div class="bn-item active" data-tab="dashboard"><span
+                    class="bn-icon">🏠</span>Home</div>
+            <div class="bn-item" data-tab="queue"><span
+                    class="bn-icon">🎟</span>Queue</div>
+            <div class="bn-item" data-tab="map"><span class="bn-icon">🗺</span>Map
+            </div>
+            <div class="bn-item" data-tab="alerts"><span
+                    class="bn-icon">🔔</span>Alerts</div>
+            <div class="bn-item" data-tab="departments"><span
+                    class="bn-icon">🏢</span>Depts</div>
+        </div>
+    </nav>
+    <div id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
